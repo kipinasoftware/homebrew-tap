@@ -1,6 +1,6 @@
 cask "isolagent" do
-  version "1.12.0"
-  sha256 "ac63612e07da5b503661ecfd4bf071c1695f65835ad8d07966a57db0fb36479c"
+  version "1.13.0"
+  sha256 "7f1b76dd4a1038a1afcd9f9ab9dba32fde2255eeed51cfab437a4da55a1ac025"
 
   url "https://github.com/kipinasoftware/isolagent/releases/download/v#{version}/isolagent-v#{version}-darwin-arm64.tar.gz"
   name "isolagent"
